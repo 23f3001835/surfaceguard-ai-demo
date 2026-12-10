@@ -3,5 +3,5 @@ torch
 numpy
 pillow
 safetensors
-gradio
+streamlit
 segmentation-models-pytorch
