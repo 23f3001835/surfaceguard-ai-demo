@@ -1,3 +1,13 @@
+Launch (Colab):
+
+!git clone https://github.com/23f3001835/surfaceguard-ai-demo.git
+
+%cd surfaceguard-ai-demo
+
+!pip install -q -r requirements.txt
+
+!SHARE=1 python app.py
+
 ---
 title: SurfaceGuard AI
 sdk: gradio
@@ -24,12 +34,4 @@ Run with a temporary public link (for example in Colab):
 
 The competition submission averaged 9 models (public score 0.67736). This demo uses one of them to stay light enough to host.
 
-Launch (Colab):
 
-!git clone https://github.com/23f3001835/surfaceguard-ai-demo.git
-
-%cd surfaceguard-ai-demo
-
-!pip install -q -r requirements.txt
-
-!SHARE=1 python app.py
