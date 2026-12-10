@@ -27,6 +27,9 @@ The competition submission averaged 9 models (public score 0.67736). This demo u
 Launch (Colab):
 
 !git clone https://github.com/<your-username>/surfaceguard-ai-demo.git
+
 %cd surfaceguard-ai-demo
+
 !pip install -q -r requirements.txt
+
 !SHARE=1 python app.py
