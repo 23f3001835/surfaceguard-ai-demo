@@ -1,13 +1,3 @@
-Launch (Colab):
-
-!git clone https://github.com/23f3001835/surfaceguard-ai-demo.git
-
-%cd surfaceguard-ai-demo
-
-!pip install -q -r requirements.txt
-
-!SHARE=1 python app.py
-
 ---
 title: SurfaceGuard AI
 sdk: gradio
@@ -25,13 +15,20 @@ Per-class threshold, minimum-area and minimum-peak rules clean the masks, with o
 Files: app.py (interface and prediction), model.safetensors (weights), config.json (architecture, labels, post-processing),
 preprocessor_config.json (input size and normalisation), requirements.txt, samples/ (training-set images).
 
-Run locally:
-    pip install -r requirements.txt
-    python app.py
+## Launch (Colab)
 
-Run with a temporary public link (for example in Colab):
-    SHARE=1 python app.py
+```
+!git clone https://github.com/23f3001835/surfaceguard-ai-demo.git
+%cd surfaceguard-ai-demo
+!pip install -q -r requirements.txt
+!SHARE=1 python app.py
+```
 
-The competition submission averaged 9 models (public score 0.67736). This demo uses one of them to stay light enough to host.
+Open the `gradio.live` link it prints (valid while the cell runs).
 
+## Run locally
 
+```
+pip install -r requirements.txt
+python app.py
+```
