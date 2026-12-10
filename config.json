@@ -1,0 +1,63 @@
+{
+  "architectures": [
+    "UpWrapUnet"
+  ],
+  "model_type": "unet-resnet34-upscaled",
+  "encoder_name": "resnet34",
+  "in_channels": 1,
+  "num_labels": 4,
+  "input_size": [
+    192,
+    1216
+  ],
+  "output_size": [
+    128,
+    800
+  ],
+  "id2label": {
+    "0": "defect_a",
+    "1": "defect_b",
+    "2": "defect_c",
+    "3": "defect_d"
+  },
+  "label2id": {
+    "defect_a": 0,
+    "defect_b": 1,
+    "defect_c": 2,
+    "defect_d": 3
+  },
+  "activation": "sigmoid",
+  "tta_flips": [
+    [],
+    [
+      -1
+    ],
+    [
+      -2
+    ],
+    [
+      -1,
+      -2
+    ]
+  ],
+  "postprocess": {
+    "threshold": [
+      0.3,
+      0.1,
+      0.3,
+      0.3
+    ],
+    "min_area": [
+      100,
+      200,
+      100,
+      400
+    ],
+    "min_peak": [
+      0.5,
+      0.7,
+      0.7,
+      0.5
+    ]
+  }
+}
